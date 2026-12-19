@@ -1,4 +1,5 @@
-# Simple Calculator
+
+import math
 
 print("Simple Calculator")
 print("Operators: +  -  *  /  ^ (power)")
@@ -20,20 +21,26 @@ while True:
 
         if operator == "+":
             result = a + b
+
         elif operator == "-":
             result = a - b
+
         elif operator == "*":
             result = a * b
+
         elif operator == "/":
             result = a / b
-        else:
-            result = a ** b
+
+        elif operator == "^":
+            result = math.pow(a, b)
 
         print("Result:", result)
 
     except ValueError:
         print("Error: Please enter numbers only.")
+
     except ZeroDivisionError:
         print("Error: Cannot divide by zero.")
+
     except OverflowError:
         print("Error: Result is too large.")
