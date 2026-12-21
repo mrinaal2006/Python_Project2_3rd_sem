@@ -1,8 +1,8 @@
 
-import math
+
 
 print("Simple Calculator")
-print("Operators: +  -  *  /  ^ (power)")
+print("Operators: +  -  *  /  ** (power)")
 
 while True:
     operator = input("\nEnter operator (or q to quit): ").strip()
@@ -11,7 +11,7 @@ while True:
         print("Goodbye!")
         break
 
-    if operator not in ["+", "-", "*", "/", "^"]:
+    if operator not in ["+", "-", "*", "/", "**"]:
         print("Error: Invalid operator.")
         continue
 
@@ -31,8 +31,8 @@ while True:
         elif operator == "/":
             result = a / b
 
-        elif operator == "^":
-            result = math.pow(a, b)
+        elif operator == "**":
+            result = a**b
 
         print("Result:", result)
 
